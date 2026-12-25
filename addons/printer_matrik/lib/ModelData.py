@@ -6,7 +6,7 @@ import math
 import jinja2
 import os
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from lib import Formatter
 from lib import PrintJob
 from data.UserData import UserData
